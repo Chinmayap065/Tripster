@@ -263,7 +263,7 @@ def find_attractions_api(destination: str, lat: float, lng: float, radius_m: int
     # Try Nearby Search first for tourist attractions, ranked by popularity
     nearby_result = gplaces_new_nearby(
         lat=lat, lng=lng, radius_m=radius_m,
-        included_types=["tourist_attraction", "park", "museum", "landmark"],
+        included_types=["tourist_attraction", "park", "museum"],
         rank_preference="POPULARITY",
         max_results=max_results
     )
